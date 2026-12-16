@@ -93,22 +93,22 @@
     },
     {
       "title": "Podcast Vinos con Marypepa",
-      "desc": "Podcast Vinos con Marypepa. Un podcast para conversar con los protagonistas del vino. [Youtube](https://www.youtube.com/@detripascorazonvinos), [Spotify](https://open.spotify.com/show/5JyFaOSOHuWG1PmKo462ZD?si=c1c5b6991ac34276) y [Apple Podcast](https://podcasts.apple.com/us/podcast/vinos-con-marypepa/id1847634180).\n\nSuscríbete a mi canal de youtube [@detripascorazonvinos](https://www.youtube.com/@detripascorazonvinos).\n\nPodcast abierto para toda la industria del vino. Siempre en búsqueda de nuevas historias y nuevos auspiciadores.",
+      "desc": "Podcast Vinos con Marypepa. Un podcast para conversar con los protagonistas del vino. [Youtube](https://www.youtube.com/@detripascorazonvinos), [Spotify](https://open.spotify.com/show/5JyFaOSOHuWG1PmKo462ZD?si=c1c5b6991ac34276) y [Apple Podcast](https://podcasts.apple.com/us/podcast/vinos-con-marypepa/id1847634180).\n\nSuscríbete a mi canal de youtube [@detripascorazonvinos](https://www.youtube.com/@detripascorazonvinos).\n\nPodcast abierto para toda la industria del vino. Siempre en búsqueda de nuevas historias y nuevos auspiciadores.\n\nEste 2027, va por su 3era Temporada",
       "images": [
         {
-          "src": "/src/assets/mpj-35.jpg",
+          "src": "/src/assets/miguel-torres-.png",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-36.jpg",
+          "src": "/src/assets/gabriel-yotube-.png",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-38.jpg",
+          "src": "/src/assets/santa-cruz-miniatura-verdade.png",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-39.jpg",
+          "src": "/src/assets/miniatura-de-valdivieso-.png",
           "position": "center"
         },
         {
@@ -117,23 +117,24 @@
           "cover": true
         },
         {
-          "src": "/src/assets/mpj-42.jpg",
+          "src": "/src/assets/joaquin-hidalgo-.png",
+          "position": "center",
+          "cover": true
+        },
+        {
+          "src": "/src/assets/casas-bucalemu.png",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-44.jpg",
+          "src": "/src/assets/47-enologas-chilenas.png",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-48.png",
+          "src": "/src/assets/bouchon-43.png",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-50.png",
-          "position": "center"
-        },
-        {
-          "src": "/src/assets/mpj-53.webp",
+          "src": "/src/assets/miniatura-para-julio-alonso.png",
           "position": "center"
         }
       ]
