@@ -8,19 +8,20 @@
       "desc": "Con amplia experiencia en gestión de prensa y en organización de eventos de vinos, catas, ferias de vinos, te ayudo a que tu evento sea un éxito.\n\nEres una **viña** y vas a lanzar un nuevo vino, nueva etiqueta, veámoslo juntos, yo te ayudo.\n\nEres un **Restaurante** y tienes una carta de vinos que quieres potenciar en prensa, veámoslo juntos, yo te ayudo.\n\nTienes una **marca relacionada con el vino, B2B** que quieres potenciar, mostrar, dar a conocer y quieres hacer tu evento, veámoslo juntos, yo te ayudo.\n\n**No eres de la industria del vino** pero quieres hacer una cata de vinos, quieres una reunión de directorio que termine en una cena maridaje, una salida a una viña con tu equipo de la oficina, veámoslo juntos, yo te ayudo.",
       "images": [
         {
-          "src": "/src/assets/mpj-05.jpg",
+          "src": "/src/assets/whatsapp-image-2026-12-16-at-17.41.1oo.jpeg",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-10.jpeg",
+          "src": "/src/assets/whatsapp-image-2026-12-16-at-17.41.13.jpeg",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-16.jpg",
-          "position": "center"
+          "src": "/src/assets/0x7a7926.jpg",
+          "position": "center",
+          "cover": true
         },
         {
-          "src": "/src/assets/mpj-17.jpg",
+          "src": "/src/assets/equipo-coravin-y-prensa-.jpg",
           "position": "center"
         },
         {
@@ -32,7 +33,7 @@
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-61.jpeg",
+          "src": "/src/assets/dsc03064.jpg",
           "position": "center"
         },
         {
@@ -40,7 +41,7 @@
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-19.jpg",
+          "src": "/src/assets/marcello-magaldi-mp-jiménez-ferran-collell.jpg",
           "position": "center"
         },
         {
@@ -65,7 +66,7 @@
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-20.jpg",
+          "src": "/src/assets/dsc03067.jpg",
           "position": "center"
         },
         {
@@ -77,15 +78,7 @@
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-25.jpg",
-          "position": "center"
-        },
-        {
           "src": "/src/assets/mpj-26.jpg",
-          "position": "center"
-        },
-        {
-          "src": "/src/assets/mpj-32.png",
           "position": "center"
         },
         {
@@ -146,127 +139,5 @@
       ]
     }
   ],
-  "podcast_desc": "No te pierdas todos los viernes un estreno. Conversaciones en torno al vino, junto con sus protagonistas, enólogas y enólogos. Haciendo un salud por el vino y por el vino Chileno.",
-  "clients": [
-    {
-      "name": "Coravin",
-      "logo": "/assets/clientes/coravin.png"
-    },
-    {
-      "name": "Valdivieso",
-      "logo": "/assets/clientes/valdivieso.png"
-    },
-    {
-      "name": "Valle Secreto",
-      "logo": "/assets/clientes/valle-secreto.png"
-    },
-    {
-      "name": "Hyatt",
-      "logo": "/assets/clientes/hyatt.png"
-    },
-    {
-      "name": "Grupo Altasur",
-      "logo": "/assets/clientes/altasur.png"
-    },
-    {
-      "name": "TerraNoble",
-      "logo": "/assets/clientes/terranoble.png"
-    },
-    {
-      "name": "Descorchados",
-      "logo": "/assets/clientes/descorchados.png"
-    },
-    {
-      "name": "Premium Tasting",
-      "logo": "/assets/clientes/premium-tasting.png"
-    },
-    {
-      "name": "Nestlé",
-      "logo": "/assets/clientes/nestle.png"
-    },
-    {
-      "name": "Don Carlos",
-      "logo": "/assets/clientes/don-carlos.png"
-    },
-    {
-      "name": "Café Turri",
-      "logo": "/assets/clientes/cafe-turri.png"
-    },
-    {
-      "name": "Aresti",
-      "logo": "/assets/clientes/aresti.png"
-    },
-    {
-      "name": "El Mundo del Vino",
-      "logo": "/assets/clientes/el-mundo-del-vino.png"
-    },
-    {
-      "name": "William Fèvre Chile",
-      "logo": "/assets/clientes/william-fevre.png"
-    },
-    {
-      "name": "Piedra Sagrada",
-      "logo": "/assets/clientes/piedra-sagrada.png"
-    },
-    {
-      "name": "Viña Maquis",
-      "logo": "/assets/clientes/vina-maquis.png"
-    },
-    {
-      "name": "DIAM",
-      "logo": "/assets/clientes/diam.png"
-    },
-    {
-      "name": "Massonez Family",
-      "logo": "/assets/clientes/massonez-family.png"
-    },
-    {
-      "name": "Bodegas RE",
-      "logo": "/assets/clientes/bodegas-re.png"
-    },
-    {
-      "name": "François Lurton",
-      "logo": "/assets/clientes/francois-lurton.png"
-    },
-    {
-      "name": "Green Queen",
-      "logo": "/assets/clientes/green-queen.png"
-    },
-    {
-      "name": "Odfjell",
-      "logo": "/assets/clientes/odfjell.png"
-    },
-    {
-      "name": "Les Dix Vins",
-      "logo": "/assets/clientes/les-dix-vins.png"
-    },
-    {
-      "name": "Koyle",
-      "logo": "/assets/clientes/koyle.png"
-    },
-    {
-      "name": "Fundación Descubreme",
-      "logo": "/assets/clientes/fundacion-descubreme.png"
-    },
-    {
-      "name": "Santa Ema",
-      "logo": "/assets/clientes/santa-ema.png"
-    },
-    {
-      "name": "Laura Hartwig",
-      "logo": "/assets/clientes/laura-hartwig.png"
-    },
-    {
-      "name": "Morandé",
-      "logo": "/assets/clientes/morande.png"
-    },
-    {
-      "name": "Tres Palacios",
-      "logo": "/assets/clientes/tres-palacios.png"
-    },
-    {
-      "name": "Concours Mondial de Bruxelles",
-      "logo": "/assets/clientes/concours-mondial-bruxelles.png"
-    }
-  ]
+  "podcast_desc": "No te pierdas todos los viernes un estreno. Conversaciones en torno al vino, junto con sus protagonistas, enólogas y enólogos. Haciendo un salud por el vino y por el vino Chileno."
 }
