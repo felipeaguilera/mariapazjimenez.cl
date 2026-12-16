@@ -8,5 +8,15 @@
 </head>
 <body>
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    // El panel en español deja en inglés los botones "Add ...": los pasa a "Agregar ...".
+    new MutationObserver(function () {
+      document.querySelectorAll('button').forEach(function (b) {
+        b.childNodes.forEach(function (n) {
+          if (n.nodeType === 3 && /^Add /.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/^Add /, 'Agregar ');
+        });
+      });
+    }).observe(document.body, { childList: true, subtree: true });
+  </script>
 </body>
 </html>

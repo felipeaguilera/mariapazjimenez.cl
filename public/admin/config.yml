@@ -69,6 +69,7 @@ collections:
           - label: "Logos de clientes"
             name: "clients"
             widget: "list"
+            label_singular: "logo"
             summary: "{{fields.name}}"
             hint: "Para sumar un cliente, haz clic en 'Agregar' y sube su logo. Se muestra en gris, del mismo tamaño que los demás. Arrastra para cambiar el orden."
             fields:
