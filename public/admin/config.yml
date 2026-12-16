@@ -50,7 +50,7 @@ collections:
                 hint: "Agrega o quita fotos de esta sección. Se muestran en orden aleatorio, salvo la que marques como portada."
                 summary: "{{fields.src}}"
                 fields:
-                  - { label: "Foto", name: "src", widget: "image" }
+                  - { label: "Foto", name: "src", widget: "image", media_folder: "/src/assets", public_folder: "/src/assets" }
                   - label: "Portada fija"
                     name: "cover"
                     widget: "boolean"
@@ -109,7 +109,7 @@ collections:
                 hint: "Agrega o quita fotos de esta etapa. Se muestran en orden aleatorio, salvo la que marques como portada."
                 summary: "{{fields.src}}"
                 fields:
-                  - { label: "Foto", name: "src", widget: "image" }
+                  - { label: "Foto", name: "src", widget: "image", media_folder: "/src/assets", public_folder: "/src/assets" }
                   - label: "Portada fija"
                     name: "cover"
                     widget: "boolean"
