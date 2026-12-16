@@ -630,6 +630,13 @@ const clientLogos = (content.clients || []).filter((c) => c && c.logo).map((c) =
       margin: 0 auto;
     }
 
+    /* Si hay un numero impar de tarjetas, la ultima queda centrada y del mismo ancho */
+    .work-grid > .work-card:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      justify-self: center;
+      width: calc(50% - 12px);
+    }
+
     .clients-section {
       padding: var(--section-padding-vertical-desktop) 0;
     }
