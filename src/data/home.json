@@ -146,5 +146,127 @@
       ]
     }
   ],
-  "podcast_desc": "No te pierdas todos los viernes un estreno. Conversaciones en torno al vino, junto con sus protagonistas, enólogas y enólogos. Haciendo un salud por el vino y por el vino Chileno."
+  "podcast_desc": "No te pierdas todos los viernes un estreno. Conversaciones en torno al vino, junto con sus protagonistas, enólogas y enólogos. Haciendo un salud por el vino y por el vino Chileno.",
+  "clients": [
+    {
+      "name": "Coravin",
+      "logo": "/assets/clientes/coravin.png"
+    },
+    {
+      "name": "Valdivieso",
+      "logo": "/assets/clientes/valdivieso.png"
+    },
+    {
+      "name": "Valle Secreto",
+      "logo": "/assets/clientes/valle-secreto.png"
+    },
+    {
+      "name": "Hyatt",
+      "logo": "/assets/clientes/hyatt.png"
+    },
+    {
+      "name": "Grupo Altasur",
+      "logo": "/assets/clientes/altasur.png"
+    },
+    {
+      "name": "TerraNoble",
+      "logo": "/assets/clientes/terranoble.png"
+    },
+    {
+      "name": "Descorchados",
+      "logo": "/assets/clientes/descorchados.png"
+    },
+    {
+      "name": "Premium Tasting",
+      "logo": "/assets/clientes/premium-tasting.png"
+    },
+    {
+      "name": "Nestlé",
+      "logo": "/assets/clientes/nestle.png"
+    },
+    {
+      "name": "Don Carlos",
+      "logo": "/assets/clientes/don-carlos.png"
+    },
+    {
+      "name": "Café Turri",
+      "logo": "/assets/clientes/cafe-turri.png"
+    },
+    {
+      "name": "Aresti",
+      "logo": "/assets/clientes/aresti.png"
+    },
+    {
+      "name": "El Mundo del Vino",
+      "logo": "/assets/clientes/el-mundo-del-vino.png"
+    },
+    {
+      "name": "William Fèvre Chile",
+      "logo": "/assets/clientes/william-fevre.png"
+    },
+    {
+      "name": "Piedra Sagrada",
+      "logo": "/assets/clientes/piedra-sagrada.png"
+    },
+    {
+      "name": "Viña Maquis",
+      "logo": "/assets/clientes/vina-maquis.png"
+    },
+    {
+      "name": "DIAM",
+      "logo": "/assets/clientes/diam.png"
+    },
+    {
+      "name": "Massonez Family",
+      "logo": "/assets/clientes/massonez-family.png"
+    },
+    {
+      "name": "Bodegas RE",
+      "logo": "/assets/clientes/bodegas-re.png"
+    },
+    {
+      "name": "François Lurton",
+      "logo": "/assets/clientes/francois-lurton.png"
+    },
+    {
+      "name": "Green Queen",
+      "logo": "/assets/clientes/green-queen.png"
+    },
+    {
+      "name": "Odfjell",
+      "logo": "/assets/clientes/odfjell.png"
+    },
+    {
+      "name": "Les Dix Vins",
+      "logo": "/assets/clientes/les-dix-vins.png"
+    },
+    {
+      "name": "Koyle",
+      "logo": "/assets/clientes/koyle.png"
+    },
+    {
+      "name": "Fundación Descubreme",
+      "logo": "/assets/clientes/fundacion-descubreme.png"
+    },
+    {
+      "name": "Santa Ema",
+      "logo": "/assets/clientes/santa-ema.png"
+    },
+    {
+      "name": "Laura Hartwig",
+      "logo": "/assets/clientes/laura-hartwig.png"
+    },
+    {
+      "name": "Morandé",
+      "logo": "/assets/clientes/morande.png"
+    },
+    {
+      "name": "Tres Palacios",
+      "logo": "/assets/clientes/tres-palacios.png"
+    },
+    {
+      "name": "Concours Mondial de Bruxelles",
+      "logo": "/assets/clientes/concours-mondial-bruxelles.png"
+    }
+  ]
 }

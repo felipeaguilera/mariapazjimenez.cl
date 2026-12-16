@@ -3,6 +3,20 @@ import Base from '../layouts/Base.astro';
 import ImageCarousel from '../components/ImageCarousel.astro';
 import content from '../data/home.json';
 import { mdLiteToHtml } from '../utils/mdlite';
+
+// Logos de clientes: tamaño visual parejo segun proporcion (area similar), calculado al compilar
+import path from 'node:path';
+import { imageDims } from '../utils/imageDims';
+const clientLogos = (content.clients || []).filter((c) => c && c.logo).map((c) => {
+  const dims = imageDims(path.join(process.cwd(), 'public', c.logo));
+  const ratio = dims && dims.height ? dims.width / dims.height : 2;
+  const K = 3600; // area objetivo en px
+  let h = Math.sqrt(K / ratio);
+  let w = h * ratio;
+  const s = Math.min(1, 170 / w, 64 / h);
+  w = Math.round(w * s); h = Math.round(h * s);
+  return { ...c, w, h };
+});
 ---
 
 <Base title="María Paz Jiménez — Periodista y comunicadora de vinos">
@@ -84,9 +98,13 @@ import { mdLiteToHtml } from '../utils/mdlite';
         <span class="label-line"></span>
       </div>
       <h2 class="section-title clients-title">Han confiado en mi trabajo</h2>
-      <div class="clients-image-wrapper">
-        <img src="/assets/clientes-logos-maria-paz.jpg" alt="Clientes de María Paz Jiménez" class="clients-image" loading="lazy" />
-      </div>
+      <ul class="clients-grid">
+        {clientLogos.map((c) => (
+          <li class="client-logo">
+            <img src={c.logo} alt={c.name || 'Cliente'} width={c.w} height={c.h} style={`--w:${c.w}px`} loading="lazy" />
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 
@@ -373,24 +391,44 @@ import { mdLiteToHtml } from '../utils/mdlite';
     text-align: center;
   }
 
-  .clients-image-wrapper {
-    max-width: 900px;
+  .clients-grid {
+    list-style: none;
     margin: 0 auto;
-    overflow: hidden;
+    padding: 0;
+    max-width: 960px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 36px 48px;
   }
 
-  .clients-image {
-    width: 100%;
-    height: auto;
+  .client-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 72px;
+  }
+
+  .client-logo img {
     display: block;
+    width: var(--w);
+    max-width: 100%;
+    height: auto;
     filter: grayscale(100%);
-    opacity: 0.7;
-    transition: filter 0.3s ease, opacity 0.3s ease;
+    mix-blend-mode: multiply;
+    opacity: 0.85;
+    transition: opacity 0.3s ease;
   }
 
-  .clients-image:hover {
-    filter: grayscale(0%);
+  .client-logo img:hover {
     opacity: 1;
+  }
+
+  @media (max-width: 640px) {
+    .clients-grid { gap: 24px 28px; }
+    .client-logo { height: 56px; }
+    .client-logo img { width: calc(var(--w) * 0.72); }
   }
 
   /* --- 5. PODCAST SECTION --- */
