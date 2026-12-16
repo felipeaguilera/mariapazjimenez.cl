@@ -100,21 +100,9 @@
           "position": "center"
         },
         {
-          "src": "/src/assets/gabriel-yotube-.png",
-          "position": "center"
-        },
-        {
-          "src": "/src/assets/santa-cruz-miniatura-verdade.png",
-          "position": "center"
-        },
-        {
-          "src": "/src/assets/miniatura-de-valdivieso-.png",
-          "position": "center"
-        },
-        {
           "src": "/src/assets/mpj-41.jpg",
           "position": "center",
-          "cover": true
+          "cover": false
         },
         {
           "src": "/src/assets/whatsapp-image-2026-08-21-at-12.22.04.jpeg",
@@ -122,19 +110,15 @@
           "cover": true
         },
         {
-          "src": "/src/assets/casas-bucalemu.png",
+          "src": "/src/assets/mpj-39.jpg",
           "position": "center"
         },
         {
-          "src": "/src/assets/47-enologas-chilenas.png",
+          "src": "/src/assets/mpj-42.jpg",
           "position": "center"
         },
         {
-          "src": "/src/assets/bouchon-43.png",
-          "position": "center"
-        },
-        {
-          "src": "/src/assets/miniatura-para-julio-alonso.png",
+          "src": "/src/assets/mpj-38.jpg",
           "position": "center"
         }
       ]
