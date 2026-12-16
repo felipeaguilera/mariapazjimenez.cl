@@ -4,49 +4,76 @@
     {
       "period": "2007 · presente",
       "title": "Propia empresa SpA",
-      "desc": "Desde que creé mi propia empresa en 2007, he tenido múltiples clientes desarrollando gestiones de prensa, organizando lanzamientos de nuevos vinos, organizando ferias de vinos junto a Descorchados. Editando un diario mensual tipo carta de vinos para restaurante Café Turri, uno de mis proyectos más queridos. Inauguré la nueva bodega de vino de viña Lurton en Mendoza. Inauguré en Pelequén la nueva bodega Aventura de Viña Morandé, evento precioso que contó con la excelente gastronomía de Pilar Rodríguez.\n\nRealicé 16 ferias de vinos en Santiago, 2 ferias en Viña del Mar, 2 ferias en Pichilemu (Colchagua) junto con Descorchados, ferias exitosas donde revisé cada detalle.\n\nHoy con mi empresa desarrollo mi proyecto más personal: mi podcast Vinos con MaryPepa (YouTube, Spotify y Apple podcast) donde me siento cómoda y sin presiones para conversar y entrevistar a los protagonistas del vino en Chile y en el mundo.",
+      "desc": "Desde que creé mi propia empresa de Comunicaciones en 2007, he tenido múltiples clientes. Sobre todo viñas, tiendas de vino y restaurantes. Desarrollando gestiones de prensa, organizando lanzamientos de nuevos vinos, organizando ferias de vinos. \n\nEste 2026,  realicé tres eventos importantes: Mi propia Feria de Vinos con Enólogas Power en W Santiago. El lanzamiento del nuevo Viognier de Viña Valle Secreto y el WorkPress para dar a conocer la marca Coravin entre influencer y prensa especializada. \n\nAdemás, con mi empresa de comuncaciones desarrollo mi proyecto más personal: mi podcast Vinos con MaryPepa (YouTube, Spotify y Apple podcast) donde me siento cómoda y sin presiones para conversar y entrevistar a los protagonistas del vino en Chile y en el mundo.\n\n\n\n",
       "extended_text": "",
       "images": [
         {
-          "src": "/src/assets/mpj-01.jpg",
+          "src": "/src/assets/dsc03067.jpg",
           "position": "center",
           "cover": true
         },
         {
-          "src": "/src/assets/mpj-08.jpg",
+          "src": "/src/assets/0x7a7926.jpg",
+          "position": "center",
+          "cover": true
+        },
+        {
+          "src": "/src/assets/equipo-coravin-y-prensa-.jpg",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-09.jpg",
+          "src": "/src/assets/la-cava-de-cris.jpg",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-10.jpeg",
+          "src": "/src/assets/0x7a7987.jpg",
           "position": "center"
         },
         {
-          "src": "/src/assets/mpj-17.jpg",
-          "position": "center"
-        },
-        {
-          "src": "/src/assets/mpj-25.jpg",
+          "src": "/src/assets/0x7a8076.jpg",
           "position": "center"
         },
         {
           "src": "/src/assets/mpj-64.jpeg",
-          "position": "center"
+          "position": "center",
+          "cover": true
+        },
+        {
+          "cover": false,
+          "position": "center",
+          "src": "/src/assets/dsc03184.jpg"
+        },
+        {
+          "cover": false,
+          "position": "center",
+          "src": "/src/assets/dsc03136.jpg"
         }
       ]
     },
     {
       "period": "2009 · 2026",
       "title": "Descorchados",
-      "desc": "Grandes momentos en Descorchados como productora comercial y ejecutiva. 18 Guías de Vinos. 20 Ferias de Vinos. Muchísimos vinos catados.",
+      "desc": "Grandes momentos en Descorchados como productora comercial y ejecutiva. 18 Guías de Vinos. 20 Ferias de Vinos. Muchísimos vinos catados. Organización Ferias de vinos en: Santiago, Viña del Mar. Pichilemu. Puerto Varas. NY. Sao Paulo. ",
       "extended_text": "",
       "images": [
         {
           "src": "/src/assets/mpj-54.jpg",
           "position": "center"
+        },
+        {
+          "cover": false,
+          "position": "center",
+          "src": "/src/assets/mpj-10.jpeg"
+        },
+        {
+          "cover": false,
+          "position": "center",
+          "src": "/src/assets/mpj-17.jpg"
+        },
+        {
+          "cover": false,
+          "position": "center",
+          "src": "/src/assets/mpj-18.jpg"
         }
       ],
       "desktopRatio": "3 / 2"
