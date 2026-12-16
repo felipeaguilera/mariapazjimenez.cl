@@ -2,12 +2,13 @@
 import Base from '../layouts/Base.astro';
 import ImageCarousel from '../components/ImageCarousel.astro';
 import content from '../data/home.json';
+import clientsData from '../data/clients.json';
 import { mdLiteToHtml } from '../utils/mdlite';
 
 // Logos de clientes: tamaño visual parejo segun proporcion (area similar), calculado al compilar
 import path from 'node:path';
 import { imageDims } from '../utils/imageDims';
-const clientLogos = (content.clients || []).filter((c) => c && c.logo).map((c) => {
+const clientLogos = (clientsData.clients || []).filter((c) => c && c.logo).map((c) => {
   const dims = imageDims(path.join(process.cwd(), 'public', c.logo));
   const ratio = dims && dims.height ? dims.width / dims.height : 2;
   const K = 3600; // area objetivo en px

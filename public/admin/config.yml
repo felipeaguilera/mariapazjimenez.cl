@@ -66,6 +66,22 @@ collections:
                       - { label: "Derecha", value: "right" }
                     hint: "Solo se nota en fotos horizontales anchas. Define qué parte de la foto se ve dentro del marco vertical."
 
+          - label: "Descripción del podcast"
+            name: "podcast_desc"
+            widget: "markdown"
+            buttons: ["bold", "italic", "link"]
+            minimal: true
+            hint: "2–3 líneas sobre el podcast Vinos con Marypepa. Usa la barra para negrita, cursiva o agregar un link."
+
+  - name: "clientes"
+    label: "Logos de clientes"
+    files:
+      - label: "Logos de clientes"
+        name: "clientes"
+        file: "src/data/clients.json"
+        editor:
+          preview: false
+        fields:
           - label: "Logos de clientes"
             name: "clients"
             widget: "list"
@@ -75,13 +91,6 @@ collections:
             fields:
               - { label: "Logo", name: "logo", widget: "image", choose_url: false, media_folder: "/public/assets/clientes", public_folder: "/assets/clientes" }
               - { label: "Nombre del cliente", name: "name", widget: "string", required: false, hint: "Opcional. Solo para ubicarlo en esta lista." }
-
-          - label: "Descripción del podcast"
-            name: "podcast_desc"
-            widget: "markdown"
-            buttons: ["bold", "italic", "link"]
-            minimal: true
-            hint: "2–3 líneas sobre el podcast Vinos con Marypepa. Usa la barra para negrita, cursiva o agregar un link."
 
   - name: "trayectoria"
     label: "Trayectoria"
