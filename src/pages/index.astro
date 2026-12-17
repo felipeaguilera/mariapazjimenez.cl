@@ -141,7 +141,7 @@ const clientLogos = (clientsData.clients || []).filter((c) => c && c.logo).map((
         </div>
       </div>
       <div class="podcast-image-container">
-        <img src="/assets/VinosconMaripepa-Podcast.jpg" alt="Vinos con Maripepa Podcast" class="podcast-image" loading="lazy" />
+        <img src={content.podcast_image || "/assets/VinosconMaripepa-Podcast.jpg"} alt="Vinos con Maripepa Podcast" class="podcast-image" loading="lazy" />
       </div>
     </div>
   </section>

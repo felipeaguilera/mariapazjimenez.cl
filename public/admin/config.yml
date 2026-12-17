@@ -73,6 +73,13 @@ collections:
             minimal: true
             hint: "2–3 líneas sobre el podcast Vinos con Marypepa. Usa la barra para negrita, cursiva o agregar un link."
 
+          - label: "Foto del podcast"
+            name: "podcast_image"
+            widget: "image"
+            required: false
+            choose_url: false
+            hint: "Foto que acompaña la descripción del podcast. Para cambiarla, haz clic en 'Reemplazar imagen'. Si la dejas vacía, se muestra la foto de siempre."
+
   - name: "clientes"
     label: "Logos de clientes"
     files:
