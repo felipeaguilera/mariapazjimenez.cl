@@ -78,7 +78,7 @@ collections:
             widget: "image"
             required: false
             choose_url: false
-            hint: "Foto que acompaña la descripción del podcast. Para cambiarla, haz clic en 'Reemplazar imagen'. Si la dejas vacía, se muestra la foto de siempre."
+            hint: "Foto que acompaña la descripción del podcast. Para cambiarla, haz clic en 'Elige una imagen diferente'. Si la quitas, se muestra la foto de siempre."
 
   - name: "clientes"
     label: "Logos de clientes"
